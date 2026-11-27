@@ -38,7 +38,7 @@ SOFTWARE.
    </license>
 
    <url>
-      <update label="CppStyle" url="http://www.cppstyle.com/update"/>
+      <update label="CppStyle" url="https://cppstyle.zhanwei.wang/update"/>
    </url>
 
    <plugin
